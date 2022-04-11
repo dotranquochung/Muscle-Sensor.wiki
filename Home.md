@@ -1,9 +1,9 @@
 # Welcome to the journey!
 
 # Researching phase:
-How each sensor works?
-The interaction between sensors and motor.
-Pin diagram of the Arduino Uno Rev 3
+- How each sensor works?
+- The interaction between sensors and motor.
+- Pin diagram of the Arduino Uno Rev 3
 
 ## EMG Detector
 - EMG Detector has 3 pins: VCC, GND, Analog Output
