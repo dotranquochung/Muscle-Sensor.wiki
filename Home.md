@@ -19,5 +19,7 @@ muscle fibers.
 Comments:
 - This is a basic if we used Arduino IDE to code the project. However, the challenge part is to compile with avr/io with C code
 --------------------------------------------------------------------------------------------------------------------------------
-Demo:
+# Coding phase:
+--------------------------------------------------------------------------------------------------------------------------------
+# Demo phase:
 
