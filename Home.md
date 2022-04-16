@@ -28,16 +28,16 @@ Comments:
 --------------------------------------------------------------------------------------------------------------------------------
 # Demo phase:
 ## 1. Testing with Arduino IDE 
-### **Phase 1: Test the EMG Detector - Datasheet **
-After receive the package, I tested the sensor right away. 
-Electrodes placement: Placing three electrodes like in the datasheet
-**Result:** 
+### **Phase 1: Test the EMG Detector - Datasheet**
+- After receive the package, I tested the sensor right away. 
+- Electrodes placement: Placing three electrodes like in the datasheet
+#### **Result** 
 Received unexpected result due to multiple muscle activating.
 Analog output ranges from 230 - 370
 
 ### **Phase 2: Test the EMG Detector - Myoware Datashet**
-With the electrodes placement in the MyoWare Muscle Sensor datasheet, I got better results.
-**Result:**
+- With the electrodes placement in the MyoWare Muscle Sensor datasheet, I got better results.
+#### **Result:**
 Control the analog output of the signals
 Analog output ranges from 250 - 320
 
@@ -46,7 +46,7 @@ Analog output ranges from 250 - 320
 - By delaying the output of EMG, I have to wait for 1 second after contract the muscle to see the actual output on the Servo.
 #### **Result:**
 Desired output: the sensors worked together as expected.
-When the EMG outputs >300, the Servo Motor will rotate 170 degree.
+When the EMG outputs > 300, the Servo Motor will rotate 170 degree.
 
 ## 2. Testing with AVR Code
 
