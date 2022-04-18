@@ -66,6 +66,7 @@ When the EMG outputs > 300, the Servo Motor will rotate 170 degree.
 - Therefore, I replace the Servo Motor with LED to easier to implement.
 
 ### **Phase 2: Test the EMG Detector and LED**
+- LED light up when muscle is contracted but the response time is not desired.
 --------------------------------------------------------------------------------------------------------------------------------
 # Conclusion and Thoughts
 ## Conclusion
