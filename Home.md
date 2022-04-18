@@ -60,7 +60,12 @@ Desired output: the sensors worked together as expected.
 When the EMG outputs > 300, the Servo Motor will rotate 170 degree.
 
 ## 2. Testing with AVR Code
+### **Phase 1: Test the EMG Detector and Servo Motor**
+- The Servo Motor is not rotating, it seemed like it is not reading the analog output from the EMG Detector correctly.
+- After various trails, it rotated a little bit but not as desired.
+- Therefore, I replace the Servo Motor with LED to easier to implement.
 
+### **Phase 2: Test the EMG Detector and LED**
 --------------------------------------------------------------------------------------------------------------------------------
 # Conclusion and Thoughts
 ## Conclusion
@@ -69,6 +74,7 @@ When the EMG outputs > 300, the Servo Motor will rotate 170 degree.
 ![demo](https://user-images.githubusercontent.com/49627097/163747404-25c6d689-0f4b-4f6d-ab54-c50bc8146ea3.png)
 ## Thoughts
 - Compared to well-prepared code in the lab, it is really hard and required much more research/understanding.
+- With the Arduino IDE, I can easily implement the project with a few lines of code and get desired result. However, using AVR is much more challenging. Therefore, I changed Servo Motor to LED.
 
 # Resources
 - ADC AVR: https://embedds.com/adc-on-atmega328-part-1/
