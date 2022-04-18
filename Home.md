@@ -61,3 +61,15 @@ When the EMG outputs > 300, the Servo Motor will rotate 170 degree.
 
 ## 2. Testing with AVR Code
 
+--------------------------------------------------------------------------------------------------------------------------------
+# Conclusion and Thoughts
+## Conclusion
+- As shown in the demo, the response of the LED/Servo Motor is not as desired: the analog read from the EMG Sensor fluctuating a lot - it is because the muscle is hard to control.
+- Why the muscle hard to control? It is because after we contracted the bicep, it is not totally rest, we can feel it is pumped by blood. After resting for 1-2 minutes, the data is more stable - this is shown in this recorded plot.
+![demo](https://user-images.githubusercontent.com/49627097/163747404-25c6d689-0f4b-4f6d-ab54-c50bc8146ea3.png)
+## Thoughts
+- Compared to well-prepared code in the lab, it is really hard and required much more research/understanding.
+
+# Resources
+- ADC AVR: https://embedds.com/adc-on-atmega328-part-1/
+- ADC Tutorial: https://www.xanthium.in/atmega328p-10bit-sar-adc-usart-serial-transmit-to-pc-data-acquisition-tutorial
