@@ -79,3 +79,4 @@ When the EMG outputs > 300, the Servo Motor will rotate 170 degree.
 # Resources
 - ADC AVR: https://embedds.com/adc-on-atmega328-part-1/
 - ADC Tutorial: https://www.xanthium.in/atmega328p-10bit-sar-adc-usart-serial-transmit-to-pc-data-acquisition-tutorial
+- ADC reads: https://maker.pro/custom/tutorial/how-to-take-analog-readings-with-an-avr-microcontroller
