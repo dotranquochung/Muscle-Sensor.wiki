@@ -34,8 +34,8 @@ Comments:
 ## Methods used:
 - Initialization of ADC
 - ADC conversion
-+ ADC channel in the ADMUX register.
-+ This function reads ADC value from the selected channel and returns a 16-bit value.
+ + ADC channel in the ADMUX register.
+ + This function reads ADC value from the selected channel and returns a 16-bit value.
 --------------------------------------------------------------------------------------------------------------------------------
 # Demo phase:
 ## 1. Testing with Arduino IDE 
