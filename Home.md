@@ -67,6 +67,8 @@ When the EMG outputs > 300, the Servo Motor will rotate 170 degree.
 
 ### **Phase 2: Test the EMG Detector and LED**
 - LED light up when muscle is contracted but the response time is not desired.
+- It is because it takes 1-3 seconds for the muscle to fully relax.
+- Video demo: https://youtube.com/shorts/G9AUJioNAu4?feature=share
 --------------------------------------------------------------------------------------------------------------------------------
 # Conclusion and Thoughts
 ## Conclusion
