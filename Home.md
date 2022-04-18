@@ -24,16 +24,16 @@ muscle fibers.
 Comments:
 - This is a basic if we used Arduino IDE to code the project. However, the challenge part is to compile with avr/io with C code
 --------------------------------------------------------------------------------------------------------------------------------
-# Coding phase:
-## Idea:
+# Coding phase
+## Idea
 - EMG Detector will measure the electrical signal inside the muscle of the human body. Therefore, it will output the corresponding analog signal.
 - To use EMG Detector to control other sensors, we need to implement ADC in atmega328.
-## Background knowledge about AVR ADC:
+## Background knowledge about AVR ADC
 - AVR ADC must be clocked at a frequency between 50 and 200kHz. Therefore, we need to prescaller bits for system clock to fit in the required range.
 - 128 scaling factors is used by setting ADPS0, ADPS1, and ADPS2 bits in the ADCSRA register.
-## Methods used:
+## Methods used
 - Initialization of ADC
-- ADC conversion
+- ADC conversion:
  + -> ADC channel in the ADMUX register.
  + -> This function reads ADC value from the selected channel and returns a 16-bit value.
 --------------------------------------------------------------------------------------------------------------------------------
